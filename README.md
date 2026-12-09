@@ -17,6 +17,26 @@
 
 ---
 
+## Start here
+
+I build software that makes complex systems easier to operate, from AI privacy controls to Linux hardware tooling.
+
+### Hackathon showcase · CHA-BAGAN OPS AI
+
+Follow a simulated payment incident from the first alert through root-cause attribution, guarded remediation, and verification.
+
+[![CHA-BAGAN OPS AI dashboard showing incident status, error budget, and GLITCH AGENT attribution](https://raw.githubusercontent.com/shohagranasuvo/CHA-BAGAN-OPS-AI/8835173e4f3168628c2116000bcbfd6fd72f3fc5/docs/images/live-dashboard.jpg)](https://github.com/shohagranasuvo/CHA-BAGAN-OPS-AI#two-minute-judge-tour)
+
+[**Take the two-minute judge tour →**](https://github.com/shohagranasuvo/CHA-BAGAN-OPS-AI#two-minute-judge-tour)
+
+| If you came for… | Start with… |
+| --- | --- |
+| AI privacy | [Privacy-First AI Data Control Center](https://github.com/Privacy-First-AI-Data-Control-Center/Privacy-First-AI-Data-Control-Center) · See how the local agent checks AI tool calls before execution. |
+| Linux systems | [Goodix fingerprint driver](https://github.com/shohagranasuvo/linux-fingerprint-sensor-solution) · Check supported sensors and explore the enrollment workflow. |
+| Something to play | [NEON RUSH](https://github.com/shohagranasuvo/neon-rush#play) · Run a three-lane hover-bike racer locally. |
+
+---
+
 ## 🧠 About Me
 
 ```yaml
