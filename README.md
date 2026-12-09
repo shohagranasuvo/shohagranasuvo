@@ -21,14 +21,6 @@
 
 I build software that makes complex systems easier to operate, from AI privacy controls to Linux hardware tooling.
 
-### Hackathon showcase · CHA-BAGAN OPS AI
-
-Follow a simulated payment incident from the first alert through root-cause attribution, guarded remediation, and verification.
-
-[![CHA-BAGAN OPS AI dashboard showing incident status, error budget, and GLITCH AGENT attribution](https://raw.githubusercontent.com/shohagranasuvo/CHA-BAGAN-OPS-AI/8835173e4f3168628c2116000bcbfd6fd72f3fc5/docs/images/live-dashboard.jpg)](https://github.com/shohagranasuvo/CHA-BAGAN-OPS-AI#two-minute-judge-tour)
-
-[**Take the two-minute judge tour →**](https://github.com/shohagranasuvo/CHA-BAGAN-OPS-AI#two-minute-judge-tour)
-
 | If you came for… | Start with… |
 | --- | --- |
 | AI privacy | [Privacy-First AI Data Control Center](https://github.com/Privacy-First-AI-Data-Control-Center/Privacy-First-AI-Data-Control-Center) · See how the local agent checks AI tool calls before execution. |
@@ -78,6 +70,7 @@ website: https://shohagrana.me/
 | ☁️ [**secure-google-drive-backup**](https://github.com/shohagranasuvo/secure-google-drive-backup) | Zero-knowledge client-side encrypted full-PC Google Drive backup with `rclone crypt`, systemd auto-mount & MCP server | Shell · rclone · systemd · Linux |
 | ⌚ [**Nothing_X**](https://github.com/shohagranasuvo/Nothing_X) | Unofficial reverse-engineered Nothing X customization adding automatic sleep detection, phone alarms & smartwatch vibration alerts | Smali · Android Reverse Engineering |
 | 🏎️ [**neon-rush**](https://github.com/shohagranasuvo/neon-rush) | Futuristic browser survival racer built with smooth HTML5 Canvas physics and neon visual polish | TypeScript · HTML5 Canvas |
+| [**CHA-BAGAN OPS AI**](https://github.com/shohagranasuvo/CHA-BAGAN-OPS-AI) | Incident response console for a simulated payment system with attribution, remediation, and audit history | TypeScript · Next.js · NestJS |
 | 🤖 [**Natural-Language-Processing**](https://github.com/shohagranasuvo/Natural-Language-Processing) & [**machine-learning**](https://github.com/shohagranasuvo/machine-learning) | NLP pipelines, ML model training experiments, and reproducible academic notebooks | Python · Jupyter Notebook |
 | 📊 [**data-science-course-project**](https://github.com/shohagranasuvo/data-science-course-project) | Heart Disease UCI statistical analysis, preprocessing, EDA, feature engineering & class balancing | R · Data Science |
 | 🧩 [**Compiler-Design-Code**](https://github.com/shohagranasuvo/Compiler-Design-Code) & [**Data-Structure-Code**](https://github.com/shohagranasuvo/Data-Structure-Code) | Compiler construction labs, core data structures, and competitive programming solutions | C++ |
