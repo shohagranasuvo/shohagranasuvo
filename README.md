@@ -129,8 +129,8 @@ website: https://shohagrana.me/
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#5](https://github.com/shohagranasuvo/shohagranasuvo/pull/5) in [shohagranasuvo/shohagranasuvo](https://github.com/shohagranasuvo/shohagranasuvo)
-2. 💪 Opened PR [#5](https://github.com/shohagranasuvo/shohagranasuvo/pull/5) in [shohagranasuvo/shohagranasuvo](https://github.com/shohagranasuvo/shohagranasuvo)
+1. 🎉 Merged PR [#1](https://github.com/533Anik/WebTech_FinalTerm/pull/1) in [533Anik/WebTech_FinalTerm](https://github.com/533Anik/WebTech_FinalTerm)
+2. 💪 Opened PR [#1](https://github.com/533Anik/WebTech_FinalTerm/pull/1) in [533Anik/WebTech_FinalTerm](https://github.com/533Anik/WebTech_FinalTerm)
 <!--END_SECTION:activity-->
 
 ---
