@@ -129,8 +129,8 @@ website: https://shohagrana.me/
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/533Anik/WebTech_FinalTerm/pull/1) in [533Anik/WebTech_FinalTerm](https://github.com/533Anik/WebTech_FinalTerm)
-2. 💪 Opened PR [#1](https://github.com/533Anik/WebTech_FinalTerm/pull/1) in [533Anik/WebTech_FinalTerm](https://github.com/533Anik/WebTech_FinalTerm)
+1. 🚀 Published release [OpenSky 1.0.0](https://github.com/shohagranasuvo/OpenSky/releases/tag/v1.0.0) in [shohagranasuvo/OpenSky](https://github.com/shohagranasuvo/OpenSky)
+2. 🎉 Merged PR [#1](https://github.com/533Anik/WebTech_FinalTerm/pull/1) in [533Anik/WebTech_FinalTerm](https://github.com/533Anik/WebTech_FinalTerm)
 <!--END_SECTION:activity-->
 
 ---
