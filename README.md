@@ -129,8 +129,8 @@ website: https://shohagrana.me/
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [OpenSky 1.1.0](https://github.com/shohagranasuvo/OpenSky/releases/tag/v1.1.0) in [shohagranasuvo/OpenSky](https://github.com/shohagranasuvo/OpenSky)
-2. 🚀 Published release [OpenSky 1.0.0](https://github.com/shohagranasuvo/OpenSky/releases/tag/v1.0.0) in [shohagranasuvo/OpenSky](https://github.com/shohagranasuvo/OpenSky)
+1. 🚀 Published release [Twinkle Cursor 2.1.0 for Windows and Linux](https://github.com/shohagranasuvo/twinkle-cursor/releases/tag/v2.1.0) in [shohagranasuvo/twinkle-cursor](https://github.com/shohagranasuvo/twinkle-cursor)
+2. 🚀 Published release [Twinkle Cursor 2.0.1 – Windows pointer fix](https://github.com/shohagranasuvo/twinkle-cursor/releases/tag/v2.0.1) in [shohagranasuvo/twinkle-cursor](https://github.com/shohagranasuvo/twinkle-cursor)
 <!--END_SECTION:activity-->
 
 ---
