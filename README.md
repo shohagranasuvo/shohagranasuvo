@@ -129,8 +129,8 @@ website: https://shohagrana.me/
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Twinkle Cursor 2.1.0 for Windows and Linux](https://github.com/shohagranasuvo/twinkle-cursor/releases/tag/v2.1.0) in [shohagranasuvo/twinkle-cursor](https://github.com/shohagranasuvo/twinkle-cursor)
-2. 🚀 Published release [Twinkle Cursor 2.0.1 – Windows pointer fix](https://github.com/shohagranasuvo/twinkle-cursor/releases/tag/v2.0.1) in [shohagranasuvo/twinkle-cursor](https://github.com/shohagranasuvo/twinkle-cursor)
+1. 🚀 Published release [Diagnostic Center Management System v1.0.0](https://github.com/shohagranasuvo/Diagnostic-Center-Management-System/releases/tag/v1.0.0) in [shohagranasuvo/Diagnostic-Center-Management-System](https://github.com/shohagranasuvo/Diagnostic-Center-Management-System)
+2. 🚀 Published release [Twinkle Cursor 2.1.2](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.1.2) in [shohagranasuvo/twinkle-cursor-releases](https://github.com/shohagranasuvo/twinkle-cursor-releases)
 <!--END_SECTION:activity-->
 
 ---
