@@ -29,6 +29,16 @@ I build software that makes complex systems easier to operate, from AI privacy c
 
 ---
 
+## 🎬 All my projects in 24 seconds
+
+<p align="center">
+  <a href="media/projects.mp4"><img src="media/projects.gif" alt="A tour of 35 public projects in six groups: featured work, tools, apps and games, AI and data, computer science, and web backends." width="100%" /></a>
+</p>
+
+<p align="center"><a href="media/projects.mp4">Watch the video with sound</a> · Every project's README has its own short video.</p>
+
+---
+
 ## 🧠 About Me
 
 ```yaml
