@@ -139,8 +139,8 @@ website: https://shohagrana.me/
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [Twinkle Cursor 2.2.7 — Free and Pro](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.7) in [shohagranasuvo/twinkle-cursor-releases](https://github.com/shohagranasuvo/twinkle-cursor-releases)
-2. 🚀 Published release [Diagnostic Center Management System v1.0.0](https://github.com/shohagranasuvo/Diagnostic-Center-Management-System/releases/tag/v1.0.0) in [shohagranasuvo/Diagnostic-Center-Management-System](https://github.com/shohagranasuvo/Diagnostic-Center-Management-System)
+1. 💪 Opened PR [#69008](https://github.com/is-a-dev/register/pull/69008) in [is-a-dev/register](https://github.com/is-a-dev/register)
+2. 🚀 Published release [Twinkle Cursor 2.2.7 — Free and Pro](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.7) in [shohagranasuvo/twinkle-cursor-releases](https://github.com/shohagranasuvo/twinkle-cursor-releases)
 <!--END_SECTION:activity-->
 
 ---
