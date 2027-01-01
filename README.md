@@ -139,8 +139,8 @@ website: https://shohagrana.me/
 ### ⚡ Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#69008](https://github.com/is-a-dev/register/pull/69008) in [is-a-dev/register](https://github.com/is-a-dev/register)
-2. 🚀 Published release [Twinkle Cursor 2.2.7 — Free and Pro](https://github.com/shohagranasuvo/twinkle-cursor-releases/releases/tag/v2.2.7) in [shohagranasuvo/twinkle-cursor-releases](https://github.com/shohagranasuvo/twinkle-cursor-releases)
+1. 🚀 Published release [Privacy First Agent 1.1.0 — Local testing (Windows & Ubuntu)](https://github.com/Privacy-First-AI-Data-Control-Center/Privacy-First-AI-Data-Control-Center/releases/tag/v1.1.0-local.1) in [Privacy-First-AI-Data-Control-Center/Privacy-First-AI-Data-Control-Center](https://github.com/Privacy-First-AI-Data-Control-Center/Privacy-First-AI-Data-Control-Center)
+2. 💪 Opened PR [#69008](https://github.com/is-a-dev/register/pull/69008) in [is-a-dev/register](https://github.com/is-a-dev/register)
 <!--END_SECTION:activity-->
 
 ---
